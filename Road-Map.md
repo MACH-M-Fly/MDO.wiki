@@ -8,6 +8,7 @@ Road Map
 -make gradient friendly
  - use SNOPT
  - incorporate better fail flags
+ 
 
 
 ### **4.0**
@@ -19,15 +20,21 @@ Road Map
  - Stress/deflection constants
 - Add Dynamic stability constraints 
 
+
+
 ### **4.5**
 - define wing bounds using splines and control points
  - approximate curve with linear segments and n segments?
 - define load distribution of wing based on sectional lift  
 
+
+
 ### **5.0**
 - Switch to CFD analysis
  - SU2 wrapped in python
  - find/make wrapped mesh warping module 
+
+
 
 ### **6.0**
 - Switch to FEA analysis
